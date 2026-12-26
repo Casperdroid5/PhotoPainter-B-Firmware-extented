@@ -171,9 +171,3 @@ and the [Felix Chen community fork](https://github.com/felixchen-tw/PhotoPainter
 The colour-conversion work also references Wei-Ning Huang's
 [ESP32 photoframe project](https://github.com/aitjcize/esp32-photoframe).
 Third-party notices are retained.
-
-**Licensing status:** [LICENSE.md](LICENSE.md) and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) explain the upstream licensing
-gap. No blanket open-source license is claimed for the combined code. Obtain
-the necessary permissions and complete the notice audit before publishing
-the repository or UF2 outside private testing.
