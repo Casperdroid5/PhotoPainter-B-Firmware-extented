@@ -5,6 +5,9 @@ RP2350A microcontroller, 7.3-inch 800 × 480 six-colour E6 e-paper display and
 microSD storage. It lets you copy normal photos directly to the frame, without
 a desktop conversion step or hardware modifications.
 
+## Download
+[![Download firmware](https://img.shields.io/badge/Download-Firmware-blue?style=for-the-badge&logo=github)](../../releases)
+
 ## Feature comparison
 
 | Feature                        | Original Waveshare | Extended firmware |
