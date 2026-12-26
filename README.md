@@ -5,6 +5,18 @@ RP2350A microcontroller, 7.3-inch 800 × 480 six-colour E6 e-paper display and
 microSD storage. It lets you copy normal photos directly to the frame, without
 a desktop conversion step or hardware modifications.
 
+## Feature comparison
+
+| Feature                        | Original Waveshare | Extended firmware |
+| ------------------------------ | :----------------: | :---------------: |
+| Native JPEG and PNG playback   | ❌ | ✅ |
+| Automatic conversion           | ❌ | ✅ |
+| Prepared BMP playback          | ✅ | ✅ |
+| Portrait pairing               | ❌ | ✅ |
+| Persistent framebuffer caching | ❌ | ✅ |
+| USB-powered image preparation  | ❌ | ✅ |
+| Configurable image processing  | ❌ | ✅ |
+
 Regular horizontal view
 <img width="2048" height="1536" alt="single" src="https://github.com/user-attachments/assets/858bac21-bf6d-406c-92e3-2ada19921fe4" />
 
