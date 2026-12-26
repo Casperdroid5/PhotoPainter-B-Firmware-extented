@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a firmware, SD, USB, power or display issue
+body:
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      placeholder: v8.0.1
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware and SD card
+      placeholder: PhotoPainter B RP2350, SD card capacity/model, FAT32
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Settings and serial log
+      description: Remove personal photo names and sensitive information before posting.
+  - type: textarea
+    id: extras
+    attributes:
+      label: Optional photos or measurements
+      description: Upload only images you have permission to share.

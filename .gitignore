@@ -1,0 +1,25 @@
+# Build and editor output
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+.vscode/
+.idea/
+__pycache__/
+.venv/
+.pytest_cache/
+*.uf2
+*.elf
+*.map
+*.hex
+*.dis
+*.o
+# SD card files, personal photos and runtime-generated caches
+pic/
+cache/
+fileList.txt
+index.txt
+usbdisk_log.txt
+writing.tmp

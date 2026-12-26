@@ -1,0 +1,5 @@
+add_library(pp_png STATIC png_stream.c miniz.c miniz_tinfl.c)
+target_include_directories(pp_png PUBLIC ${CMAKE_CURRENT_LIST_DIR})
+target_compile_definitions(pp_png PUBLIC MINIZ_NO_ARCHIVE_APIS MINIZ_NO_DEFLATE_APIS
+    MINIZ_NO_ZLIB_APIS MINIZ_NO_STDIO MINIZ_NO_TIME MINIZ_NO_MALLOC
+    MINIZ_NO_ZLIB_COMPATIBLE_NAMES MINIZ_USE_UNALIGNED_LOADS_AND_STORES=0)
