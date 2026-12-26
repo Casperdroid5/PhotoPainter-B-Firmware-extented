@@ -24,4 +24,3 @@ to share it. Avoid uploading personal photographs or sensitive logs publicly.
 - Preserve third-party notices and establish redistribution permissions
   before publishing or accepting contributions under a new license.
 
-See [LICENSE.md](LICENSE.md) for the current licensing status.
