@@ -5,6 +5,13 @@ RP2350A microcontroller, 7.3-inch 800 × 480 six-colour E6 e-paper display and
 microSD storage. It lets you copy normal photos directly to the frame, without
 a desktop conversion step or hardware modifications.
 
+Regular horizontal view
+<img width="2048" height="1536" alt="single" src="https://github.com/user-attachments/assets/858bac21-bf6d-406c-92e3-2ada19921fe4" />
+
+Split image view (for vertical pictures)
+<img width="2048" height="1536" alt="dual" src="https://github.com/user-attachments/assets/6a02a6ce-0b8a-4689-af3f-2e103b997ebe" />
+
+
 **Release: v8.0.1.** Ink-vivid now uses continuous warm-colour mixing.
 Persistent caching and USB-powered preparation are enabled. The firmware builds
 and the host regression suite passes; longer-term physical testing is still
