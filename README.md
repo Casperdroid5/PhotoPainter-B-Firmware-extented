@@ -34,8 +34,7 @@ needed. See [release notes](docs/RELEASE_NOTES.md) and the
 [hardware acceptance checklist](docs/HARDWARE_TEST_CHECKLIST.md).
 
 > This is an independent community project, not official Waveshare firmware.
-> Public redistribution clearance is pending; see [licensing](#licensing).
-
+ 
 ## Features
 
 - Direct baseline JPEG, non-interlaced PNG and supported 24-bit BMP playback.
